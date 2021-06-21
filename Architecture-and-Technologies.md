@@ -3,5 +3,5 @@ This project will be implemented with the following technologies:
   - handle interactions
   - handle the logic for controlling the drum machine
 * p5.js
-  • handle sound playback
-  • handle looping
+  - handle sound playback
+  - handle looping
