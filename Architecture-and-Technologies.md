@@ -5,3 +5,13 @@ This project will be implemented with the following technologies:
 * p5.js
   - handle sound playback
   - handle looping
+
+File Structure:
+* drumMachine.js
+  - handle building the drum machine
+* soundLoader.js
+  - handle the importing of sounds files
+  - initialize sounds as objects within p5.js
+* sequencer.js
+  - handle the patching of drum patterns
+  - handle tempo
