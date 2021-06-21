@@ -15,3 +15,8 @@ File Structure:
 * sequencer.js
   - handle the patching of drum patterns
   - handle tempo
+* transport.js
+  - controls that will link to the sequencer for playing, stopping, or recording
+* drumCell.js
+  - responsible for an individual drum sound
+  - plays sound when clicked
