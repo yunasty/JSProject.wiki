@@ -4,3 +4,4 @@
 * Add ADSR functionality
   - implements an envelope to control the contour of the sound's amplitude
   - uses RotatingKnobs for the attack, decay, sustain, and release
+* Load sounds from alternate drum machines
