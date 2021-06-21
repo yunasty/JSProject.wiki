@@ -5,6 +5,8 @@ This project will be implemented with the following technologies:
 * p5.js
   - handle sound playback
   - handle looping
+* RotatingKnobs
+  - implement a turn knob for tempo
 
 File Structure:
 * drumMachine.js
